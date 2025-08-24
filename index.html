@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ganesh Sharma - Portfolio</title>
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; scroll-behavior: smooth; }
+    body { background: #f5f7fa; color: #333; line-height: 1.6; }
+
+    /* Header */
+    header {
+      background: linear-gradient(135deg, #2c3e50, #3498db);
+      color: #fff;
+      padding: 60px 20px;
+      text-align: center;
+      animation: fadeIn 2s ease-in-out;
+    }
+    header h1 { font-size: 3rem; font-weight: 600; }
+    header p { font-size: 1.2rem; margin-top: 10px; }
+
+    /* Navbar */
+    nav {
+      background: #2c3e50;
+      padding: 12px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 20px;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+    nav a:hover { color: #f39c12; }
+
+    /* Sections */
+    section {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    section h2 {
+      font-size: 2.2rem;
+      color: #2c3e50;
+      margin-bottom: 25px;
+      text-align: center;
+      position: relative;
+    }
+    section h2::after {
+      content: '';
+      display: block;
+      width: 60px;
+      height: 4px;
+      background: #3498db;
+      margin: 10px auto 0;
+      border-radius: 2px;
+    }
+
+    /* Skills */
+    .skills, .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+    }
+    .skills div, .projects div {
+      background: #fff;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      text-align: center;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .skills div:hover, .projects div:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+    }
+
+    /* Contact */
+    .contact {
+      text-align: center;
+      background: #ecf0f1;
+      padding: 20px;
+      border-radius: 10px;
+    }
+    .contact a {
+      color: #3498db;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .contact a:hover { text-decoration: underline; }
+
+    /* Footer */
+    footer {
+      background: #2c3e50;
+      color: #fff;
+      text-align: center;
+      padding: 18px;
+      margin-top: 30px;
+    }
+
+    /* Animations */
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>Ganesh Sharma</h1>
+    <p>3rd year BCA student aspiring Data Scientist | Learning ML</p>
+  </header>
+
+  <!-- Navbar -->
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- About -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p style="text-align:center; font-size:1.1rem; max-width:700px; margin:auto;">
+      I am a 3rd year BCA student passionate about Data Science. Skilled in Python, SQL, MongoDB, Flask and currently learning Machine Learning.
+    </p>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div>🐍 Python</div>
+      <div>🗄️ SQL</div>
+      <div>🍃 MongoDB</div>
+      <div>🌐 Flask</div>
+      <div>🤖 Machine Learning (Learning)</div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+      <div><b>📌 Project 1</b><br>Portfolio Website (This one!)</div>
+      <div><b>🚀 Project 2</b><br>Coming Soon...</div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <div class="contact">
+      <p>Email: <a href="mailto:gp801028@gmai.com">gp801028@gmai.com</a></p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Ganesh Sharma | All Rights Reserved</p>
+  </footer>
+</body>
+</html>
